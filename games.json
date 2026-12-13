@@ -1,0 +1,53 @@
+[
+  {
+    "id": "plague-inc",
+    "name": "Plague Inc: Evolved",
+    "version": "1.0",
+    "engine": "Unity",
+    "steam_folder": "PlagueInc",
+    "detect_files": [
+      "PlagueIncEvolved.exe"
+    ],
+    "package_dir": "packages/plague-inc",
+    "installed_marker": null,
+    "icon": "icons/plague-inc.jpg",
+    "icon_url": "https://raw.githubusercontent.com/kha0305/vietHoa-game/main/icons/plague-inc.jpg",
+    "package_url": "https://raw.githubusercontent.com/kha0305/vietHoa-game/main/packages/plague-inc.zip",
+    "package_size_mb": 29.49,
+    "description": "Gói Việt hóa giao diện và dữ liệu trò chơi Plague Inc: Evolved (tự động sao lưu .bak khi cài đặt)."
+  },
+  {
+    "id": "pukey-goddess",
+    "name": "PUKEY GODDESS SHOT TRICK",
+    "version": "1.0",
+    "engine": "Unreal Engine",
+    "steam_folder": "PUKEY_GODDESS_SHOT_TRICK",
+    "detect_files": [
+      "PUKEY_GODDESS_SHOT_TRICK.exe"
+    ],
+    "package_dir": "packages/pukey-goddess",
+    "installed_marker": "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/PUKEY_GODDESS_SHOT_TRICK_Vi_P.pak",
+    "icon": "icons/pukey-goddess.jpg",
+    "icon_url": "https://raw.githubusercontent.com/kha0305/vietHoa-game/main/icons/pukey-goddess.jpg",
+    "package_url": "https://raw.githubusercontent.com/kha0305/vietHoa-game/main/packages/pukey-goddess.zip",
+    "package_size_mb": 0.52,
+    "description": "Gói mod Việt hóa hội thoại và giao diện cho PUKEY GODDESS SHOT TRICK (~mods pak/ucas/utoc)."
+  },
+  {
+    "id": "untangle-demo",
+    "name": "Untangle The Internet Demo",
+    "version": "1.0",
+    "engine": "Unity (BepInEx)",
+    "steam_folder": "Untangle The Internet Demo",
+    "detect_files": [
+      "UntangleTheInternet.exe"
+    ],
+    "package_dir": "packages/untangle-demo",
+    "installed_marker": "BepInEx/Translation/vi/Text/Translations.txt",
+    "icon": "icons/untangle-demo.jpg",
+    "icon_url": "https://raw.githubusercontent.com/kha0305/vietHoa-game/main/icons/untangle-demo.jpg",
+    "package_url": "https://raw.githubusercontent.com/kha0305/vietHoa-game/main/packages/untangle-demo.zip",
+    "package_size_mb": 1.6,
+    "description": "Gói Việt hóa dùng BepInEx + XUnity.AutoTranslator kèm bộ từ điển tiếng Việt cho Untangle The Internet Demo."
+  }
+]
